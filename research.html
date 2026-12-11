@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Research | Maria Koroni</title>
-  <meta name="description" content="Research by Maria Koroni: full-waveform modelling and inversion, mantle discontinuities, core–mantle boundary waveforms, topography and basin effects, and physics-based ground motion.">
+  <meta name="description" content="Research by Maria Koroni: topography and basin effects, full-waveform modelling and inversion, mantle discontinuities, core–mantle boundary waveforms, generative waveform models and physics-based ground motion.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -36,6 +36,7 @@
       <li><a href="#inversion">Full-waveform inversion</a></li>
       <li><a href="#discontinuities">Mantle discontinuities</a></li>
       <li><a href="#cmb">Core–mantle boundary</a></li>
+      <li><a href="#machine-learning">Machine learning</a></li>
       <li><a href="#hazard">Ground motion and hazard</a></li>
     </ul>
   </section>
@@ -72,7 +73,7 @@
       <p>For global mantle discontinuities, an inversion framework was developed in which full waveforms and adjoint kernels are used to update the geometry of internal boundaries. The broader aim is to formulate inverse problems that account directly for the physics of the complete seismic wavefield.</p>
     </div>
     <figure>
-      <img src="images/fig-fwi-dark.jpg" alt="Maps of discontinuity topography over inversion iterations, with the global misfit decreasing over five iterations" loading="lazy">
+      <img src="images/fig-fwi.jpg" alt="Maps of discontinuity topography over inversion iterations, with the global misfit decreasing over five iterations" loading="lazy">
       <figcaption>Full-waveform modelling and inversion combine forward simulations, waveform measurements, adjoint sensitivity kernels and iterative model updates.</figcaption>
     </figure>
     <div class="related">
@@ -93,7 +94,7 @@
       <p>SS and PP precursor observations were examined to determine how measured traveltime shifts respond to boundary topography, volumetric elastic parameters and finite-frequency wave propagation.</p>
     </div>
     <figure>
-      <img src="images/fig-kernels-dark.jpg" alt="Sensitivity kernels of SS precursors in mantle cross-sections and on the sphere" loading="lazy" style="max-width: 760px">
+      <img src="images/fig-kernels.jpg" alt="Sensitivity kernels of SS precursors in mantle cross-sections and on the sphere" loading="lazy" style="max-width: 760px">
       <figcaption>Finite-frequency sensitivity of seismic precursor measurements to mantle discontinuity structure and surrounding elastic properties.</figcaption>
     </figure>
     <div class="related">
@@ -114,7 +115,7 @@
       <p>The approach is useful for testing the resolving power of different seismic phases and for quantifying how uncertainty in one structural component propagates into inferences about the deep mantle.</p>
     </div>
     <figure>
-      <img src="images/fig-cmb-dark.jpg" alt="Four wavefield snapshots of seismic phases interacting with the core–mantle boundary" loading="lazy">
+      <img src="images/fig-cmb.jpg" alt="Four wavefield snapshots of seismic phases interacting with the core–mantle boundary" loading="lazy">
       <figcaption>Core–mantle boundary waveforms provide a sensitive probe of deep-Earth structure and boundary complexity.</figcaption>
     </figure>
     <div class="related">
@@ -125,8 +126,26 @@
     </div>
   </section>
 
+  <section class="topic" id="machine-learning">
+    <span class="tag">05 · Machine learning</span>
+    <h2>Generative waveform models for ground motion</h2>
+    <div class="topic-text">
+      <p>Empirical ground-motion models predict single numbers, such as peak acceleration. Physics-based simulations predict whole waveforms, but become very expensive at high frequencies. Generative waveform models offer a third route: they learn from recorded data and produce complete seismograms.</p>
+      <p>In the HighFEM project, with the Swiss Data Science Center, we developed a latent denoising diffusion model for this task. It generates realistic waveforms with frequency content up to 50 Hz. It is conditioned on magnitude, distance, site condition, hypocentre depth and azimuthal gap.</p>
+      <p>Peak amplitudes derived from the generated waveforms are at least as accurate as those of local ground-motion models, with the same variability as real data. The trained model and the open-source tqdne library are publicly available.</p>
+      <p>Ongoing work couples generative models with physics-based simulations, to extend simulated ground motion to higher frequencies.</p>
+    </div>
+    <div class="related">
+      <h3>Related publications and code</h3>
+      <ul>
+        <li>Palgunadi, K. H., Bergmeister, A., Bosisio, A., Ermert, L., <strong>Koroni, M.</strong>, Perraudin, N., Dirmeier, S., Meier, M.-A. (2024). <em>High resolution seismic waveform generation using denoising diffusion.</em> arXiv preprint. <a href="https://arxiv.org/abs/2410.19343">arXiv</a></li>
+        <li>tqdne: open-source library for the pre-trained model and for training new generative models. <a href="https://github.com/highfem/tqdne">GitHub</a></li>
+      </ul>
+    </div>
+  </section>
+
   <section class="topic" id="hazard">
-    <span class="tag">05 · Hazard</span>
+    <span class="tag">06 · Hazard</span>
     <h2>Physics-based ground motion and seismic hazard</h2>
     <div class="topic-text">
       <p>Large-scale numerical simulations provide a direct route to connect crustal structure to the spatial variation of shaking. This is particularly relevant for areas where the geologic setting is complex and standard empirical ground-motion models may not fully capture the controlling physics.</p>
@@ -146,11 +165,10 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p class="eyebrow">Contact</p>
-    <a class="big-email" href="mailto:maria.koroni@sed.ethz.ch">maria.koroni@sed.ethz.ch</a>
     <div class="bottom">
       <span>© <span id="year">2026</span> Maria Koroni · Swiss Seismological Service, ETH Zürich</span>
       <div class="links">
+        <a href="mailto:maria.koroni@sed.ethz.ch">maria.koroni@sed.ethz.ch</a>
         <a href="https://scholar.google.com/citations?hl=en&amp;user=0a-Fe3cAAAAJ">Google Scholar</a>
         <a href="https://orcid.org/0000-0003-3070-2356">ORCID</a>
         <a href="https://github.com/mkoroni">GitHub</a>
