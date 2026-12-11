@@ -2,17 +2,17 @@
    One stylesheet for every page. Colours and fonts are set once here. */
 
 :root {
-  --bg: #0D1116;
-  --surface: #151B22;
-  --surface-2: #11161C;
-  --line: #252E39;
-  --line-strong: #3A4552;
-  --text: #E7ECF1;
-  --text-2: #C9D2DB;
-  --muted: #B5C0CB;
-  --faint: #95A1AD;
-  --accent: #F2A541;
-  --accent-hover: #FFD08A;
+  --bg: #F6F7F9;
+  --surface: #FFFFFF;
+  --surface-2: #ECEFF3;
+  --line: #DDE2E8;
+  --line-strong: #C2CAD3;
+  --text: #13181D;
+  --text-2: #2D3842;
+  --muted: #46525E;
+  --faint: #5D6873;
+  --accent: #9A5800;
+  --accent-hover: #6F3F00;
   --sans: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
   --mono: "IBM Plex Mono", Menlo, Consolas, monospace;
   --width: 1240px;
