@@ -1,169 +1,164 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Research | Maria Koroni</title>
-  <meta name="description" content="Research in computational seismology, seismic wave propagation, full-waveform modelling and inversion, Earth imaging, and physics-based ground-motion simulation." />
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <meta name="description" content="Research by Maria Koroni: full-waveform modelling and inversion, mantle discontinuities, core–mantle boundary waveforms, topography and basin effects, and physics-based ground motion.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
-  <header class="site-header">
-    <div>
-      <nav class="nav" aria-label="Main navigation">
-        <a class="brand" href="index.html">Maria Koroni</a>
-        <div class="nav-links">
-          <a href="research.html" class="active">Research</a>
-          <a href="students.html">Students & Projects</a>
-          <a href="publications.html">Publications</a>
-          <a href="cv.html">CV</a>
-          <a href="contact.html">Contact</a>
-        </div>
-      </nav>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Maria Koroni</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="research.html" aria-current="page">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="teaching.html">Teaching &amp; students</a>
+      <a href="cv.html">CV</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="page-head">
+    <p class="eyebrow">Research</p>
+    <h1>Modelling and inversion of seismic wave propagation</h1>
+    <p>The research combines seismic observations with numerical wave propagation, full-waveform modelling and inversion. Emphasis is placed on understanding how seismic waveforms respond to complex Earth structure, from mantle discontinuities and the core–mantle boundary to sedimentary basins, surface topography and regional ground motion.</p>
+    <p>A common thread is the use of physics-based simulations to determine where waveform information originates, how sensitivity is distributed within the Earth, and how seismic observations can be used to constrain volumetric structure and boundary geometry.</p>
+    <ul class="topic-index" style="margin-top: 36px">
+      <li><a href="#inversion">Full-waveform inversion</a></li>
+      <li><a href="#discontinuities">Mantle discontinuities</a></li>
+      <li><a href="#cmb">Core–mantle boundary</a></li>
+      <li><a href="#topography">Topography and basins</a></li>
+      <li><a href="#hazard">Ground motion and hazard</a></li>
+    </ul>
+  </section>
+
+  <section class="topic" id="inversion">
+    <span class="tag">01 · Inversion</span>
+    <h2>Full-waveform modelling and inversion</h2>
+    <div class="topic-text">
+      <p>Full seismic waveforms contain information about wave propagation, structural heterogeneity and internal interfaces that is not fully captured by simplified ray-theoretical measurements.</p>
+      <p>Spectral-element simulations, adjoint methods and iterative inversion are used to analyse this information while accounting for the finite-frequency character of seismic waves.</p>
+      <p>Waveform-based measurements and Fréchet sensitivity kernels make it possible to determine where seismic observations are sensitive to volumetric parameters and boundary topography. This provides a framework for investigating non-linear effects, parameter trade-offs and the limitations of simplified interpretations.</p>
+      <p>For global mantle discontinuities, an inversion framework was developed in which full waveforms and adjoint kernels are used to update the geometry of internal boundaries. The broader aim is to formulate inverse problems that account directly for the physics of the complete seismic wavefield.</p>
     </div>
-  </header>
+    <figure>
+      <img src="images/fig-fwi-dark.jpg" alt="Maps of discontinuity topography over inversion iterations, with the global misfit decreasing over five iterations" loading="lazy">
+      <figcaption>Full-waveform modelling and inversion combine forward simulations, waveform measurements, adjoint sensitivity kernels and iterative model updates.</figcaption>
+    </figure>
+    <div class="related">
+      <h3>Related publications</h3>
+      <ul>
+        <li><strong>Koroni, M.</strong>, Trampert, J. (2021). <em>Imaging global mantle discontinuities: a test using full waveforms and adjoint kernels.</em> Geophysical Journal International. <a href="https://doi.org/10.1093/gji/ggab119">DOI</a></li>
+        <li><strong>Koroni, M.</strong>, Bozdağ, E., Paulssen, H., Trampert, J. (2017). <em>Sensitivity analysis of seismic waveforms to upper-mantle discontinuities using the adjoint method.</em> Geophysical Journal International. <a href="https://doi.org/10.1093/gji/ggx286">DOI</a></li>
+      </ul>
+    </div>
+  </section>
 
-  <main>
-    <section>
-      <div class="section-head">
-        <p class="eyebrow">Research</p>
-        <h1 style="font-size: clamp(2.2rem, 5vw, 3rem); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 20px;">Modelling and inversion of seismic wave propagation</h1>
-        <p>The research combines seismic observations with numerical wave propagation, full-waveform modelling and inversion. Emphasis is placed on understanding how seismic waveforms respond to complex Earth structure, from mantle discontinuities and the core–mantle boundary to sedimentary basins, surface topography and regional ground motion.</p>
-        <p>A common thread is the use of physics-based simulations to determine where waveform information originates, how sensitivity is distributed within the Earth, and how seismic observations can be used to constrain volumetric structure and boundary geometry.</p>
+  <section class="topic" id="discontinuities">
+    <span class="tag">02 · 410 / 660 km</span>
+    <h2>Mantle discontinuities and precursor sensitivity</h2>
+    <div class="topic-text">
+      <p>Mantle discontinuities, particularly the interfaces near 410 and 660 km depth, provide important constraints on the thermal, mineralogical and dynamical state of the Earth's interior.</p>
+      <p>The interaction of seismic waves with these boundaries has been investigated using exact synthetic seismograms, spectral-element modelling, reflected seismic phases and adjoint sensitivity kernels.</p>
+      <p>SS and PP precursor observations were examined to determine how measured traveltime shifts respond to boundary topography, volumetric elastic parameters and finite-frequency wave propagation.</p>
+    </div>
+    <figure>
+      <img src="images/fig-kernels-dark.jpg" alt="Sensitivity kernels of SS precursors in mantle cross-sections and on the sphere" loading="lazy" style="max-width: 760px">
+      <figcaption>Finite-frequency sensitivity of seismic precursor measurements to mantle discontinuity structure and surrounding elastic properties.</figcaption>
+    </figure>
+    <div class="related">
+      <h3>Related publications</h3>
+      <ul>
+        <li><strong>Koroni, M.</strong>, Trampert, J. (2016). <em>The effect of topography of upper-mantle discontinuities on SS precursors.</em> Geophysical Journal International. <a href="https://doi.org/10.1093/gji/ggv471">DOI</a></li>
+        <li><strong>Koroni, M.</strong>, Paulssen, H., Trampert, J. (2019). <em>Sensitivity kernels of PP precursor traveltimes and their limitations for imaging topography of discontinuities.</em> Geophysical Research Letters. <a href="https://doi.org/10.1029/2018GL081592">DOI</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="topic" id="cmb">
+    <span class="tag">03 · Deep Earth</span>
+    <h2>Core–mantle boundary waveforms</h2>
+    <div class="topic-text">
+      <p>Seismic signals that interact with the core–mantle boundary are highly sensitive to heterogeneity and morphology near the boundary and are therefore valuable for probing deep-Earth structure.</p>
+      <p>By combining full-waveform simulations with phase-specific observations, it is possible to identify which parts of the signal carry information about boundary geometry and which are dominated by other structures along the path.</p>
+      <p>The approach is useful for testing the resolving power of different seismic phases and for quantifying how uncertainty in one structural component propagates into inferences about the deep mantle.</p>
+    </div>
+    <figure>
+      <img src="images/fig-cmb-dark.jpg" alt="Four wavefield snapshots of seismic phases interacting with the core–mantle boundary" loading="lazy">
+      <figcaption>Core–mantle boundary waveforms provide a sensitive probe of deep-Earth structure and boundary complexity.</figcaption>
+    </figure>
+    <div class="related">
+      <h3>Related publications</h3>
+      <ul>
+        <li><strong>Koroni, M.</strong>, Borgeaud, A., Fichtner, A., Deschamps, F. (2023). <em>An analysis of core–mantle-boundary-related seismic waves using full-waveform modelling and adjoint methods.</em> Geophysical Journal International. <a href="https://doi.org/10.1093/gji/ggac389">DOI</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="topic" id="topography">
+    <span class="tag">04 · Ground motion</span>
+    <h2>Surface topography and basin effects</h2>
+    <div class="topic-text">
+      <p>Local site response is shaped by the interaction between shallow sediments, topography and the underlying regional crustal structure. These effects are most pronounced in valleys and mountain settings, where 3D geometry and basin depth strongly modulate shaking.</p>
+      <p>In the Swiss Alps and similar settings, the relationship between basin structure, surface topography and seismic amplification is investigated using high-resolution 3D simulations and dense observational networks.</p>
+      <p>These studies aim to identify which features of the near-surface geology and valley geometry are most important in governing amplitude, duration and polarization of ground motion.</p>
+    </div>
+    <figure>
+      <video controls preload="none" poster="images/rhone-valley-simulation.jpg" aria-label="Animation of simulated ground motion in an Alpine valley">
+        <source src="images/Vallorcine_displacement.mp4" type="video/mp4">
+      </video>
+      <figcaption>Simulated ground motion in an Alpine valley showing the combined effect of 3D basin structure, sedimentary geometry and surface topography. Press play for the animation.</figcaption>
+    </figure>
+    <div class="related">
+      <h3>Related publications</h3>
+      <ul>
+        <li><strong>Koroni, M.</strong>, Ermert, L. A., Bergamo, P., Sunny, J., Fäh, D. (2026). <em>Frequency- and component-dependent topographic effects in Alpine valleys using 3D physics-based simulations.</em> Bulletin of the Seismological Society of America. <a href="https://doi.org/10.1785/0120260143">DOI</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="topic" id="hazard">
+    <span class="tag">05 · Hazard</span>
+    <h2>Physics-based ground motion and seismic hazard</h2>
+    <div class="topic-text">
+      <p>Large-scale numerical simulations provide a direct route to connect crustal structure to the spatial variation of shaking. This is particularly relevant for areas where the geologic setting is complex and standard empirical ground-motion models may not fully capture the controlling physics.</p>
+      <p>My work extends from forward wave propagation to the interpretation of observed ground motions, with a focus on identifying the structural drivers of amplitude variability and predicting realistic shaking patterns across regions.</p>
+      <p>The goal is not only to simulate strong motions, but to determine which features of the Earth need to be known for robust hazard assessment and which simplifications are scientifically justifiable.</p>
+    </div>
+    <div class="related">
+      <h3>Related work</h3>
+      <ul>
+        <li>Physics-based ground-motion modelling in the Swiss Alps and active tectonic regions</li>
+        <li>Regional simulation workflows using high-performance computing resources</li>
+        <li>Coupling of crustal structure, site effects and probabilistic seismic hazard assessment</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <a class="big-email" href="mailto:maria.koroni@sed.ethz.ch">maria.koroni@sed.ethz.ch</a>
+    <div class="bottom">
+      <span>© <span id="year">2026</span> Maria Koroni · Swiss Seismological Service, ETH Zürich</span>
+      <div class="links">
+        <a href="https://scholar.google.com/citations?hl=en&amp;user=0a-Fe3cAAAAJ">Google Scholar</a>
+        <a href="https://orcid.org/0000-0003-3070-2356">ORCID</a>
+        <a href="https://github.com/mkoroni">GitHub</a>
       </div>
-    </section>
+    </div>
+  </div>
+</footer>
 
-    <section>
-      <div class="research-accordion">
-        <details class="research-item" open>
-          <summary class="research-title">
-            <span class="research-icon">−</span>
-            <h2>Full-waveform modelling and inversion</h2>
-          </summary>
-          <div class="research-content">
-            <p>Full seismic waveforms contain information about wave propagation, structural heterogeneity and internal interfaces that is not fully captured by simplified ray-theoretical measurements.</p>
-            <p>Spectral-element simulations, adjoint methods and iterative inversion are used to analyse this information while accounting for the finite-frequency character of seismic waves.</p>
-            <p>Waveform-based measurements and Fréchet sensitivity kernels make it possible to determine where seismic observations are sensitive to volumetric parameters and boundary topography. This provides a framework for investigating non-linear effects, parameter trade-offs and the limitations of simplified interpretations.</p>
-            <p>For global mantle discontinuities, an inversion framework was developed in which full waveforms and adjoint kernels are used to update the geometry of internal boundaries. The broader aim is to formulate inverse problems that account directly for the physics of the complete seismic wavefield.</p>
-
-            <figure class="research-figure">
-              <img src="images/research-full-waveform.jpg" alt="Full-waveform modelling workflow showing forward simulation, waveform analysis, and sensitivity kernels" loading="lazy" />
-              <figcaption>Full-waveform modelling and inversion combine forward simulations, waveform measurements, adjoint sensitivity kernels and iterative model updates.</figcaption>
-            </figure>
-
-            <div class="related-work">
-              <h3>Related publications</h3>
-              <ul class="reference-list">
-                <li><strong>Koroni, M.</strong>, Trampert, J. (2021). <em>Imaging global mantle discontinuities: a test using full waveforms and adjoint kernels.</em> Geophysical Journal International. <a href="https://doi.org/10.1093/gji/ggab119" target="_blank" rel="noopener noreferrer">DOI</a></li>
-                <li><strong>Koroni, M.</strong>, Bozdağ, E., Paulssen, H., Trampert, J. (2017). <em>Sensitivity analysis of seismic waveforms to upper-mantle discontinuities using the adjoint method.</em> Geophysical Journal International. <a href="https://doi.org/10.1093/gji/ggx286" target="_blank" rel="noopener noreferrer">DOI</a></li>
-              </ul>
-            </div>
-          </div>
-        </details>
-
-        <details class="research-item">
-          <summary class="research-title">
-            <span class="research-icon">+</span>
-            <h2>Mantle discontinuities and precursor sensitivity</h2>
-          </summary>
-          <div class="research-content">
-            <p>Mantle discontinuities, particularly the interfaces near 410 and 660 km depth, provide important constraints on the thermal, mineralogical and dynamical state of the Earth's interior.</p>
-            <p>The interaction of seismic waves with these boundaries has been investigated using exact synthetic seismograms, spectral-element modelling, reflected seismic phases and adjoint sensitivity kernels.</p>
-            <p>SS and PP precursor observations were examined to determine how measured traveltime shifts respond to boundary topography, volumetric elastic parameters and finite-frequency wave propagation.</p>
-
-            <figure class="research-figure">
-              <img src="images/research-sensitivity-kernels.jpg" alt="Finite-frequency sensitivity kernels of seismic precursor phases" loading="lazy" />
-              <figcaption>Finite-frequency sensitivity of seismic precursor measurements to mantle discontinuity structure and surrounding elastic properties.</figcaption>
-            </figure>
-
-            <div class="related-work">
-              <h3>Related publications</h3>
-              <ul class="reference-list">
-                <li><strong>Koroni, M.</strong>, Trampert, J. (2015). <em>The effect of topography of upper-mantle discontinuities on SS precursors.</em> Geophysical Journal International. <a href="https://doi.org/10.1093/gji/ggu397" target="_blank" rel="noopener noreferrer">DOI</a></li>
-                <li><strong>Koroni, M.</strong>, Paulssen, H., Trampert, J. (2019). <em>Sensitivity kernels of PP precursor traveltimes and their limitations for imaging topography of discontinuities.</em> Geophysical Research Letters. <a href="https://doi.org/10.1029/2018GL081592" target="_blank" rel="noopener noreferrer">DOI</a></li>
-              </ul>
-            </div>
-          </div>
-        </details>
-
-        <details class="research-item">
-          <summary class="research-title">
-            <span class="research-icon">+</span>
-            <h2>Core–mantle boundary waveforms</h2>
-          </summary>
-          <div class="research-content">
-            <p>Seismic signals that interact with the core–mantle boundary are highly sensitive to heterogeneity and morphology near the boundary and are therefore valuable for probing deep-Earth structure.</p>
-            <p>By combining full-waveform simulations with phase-specific observations, it is possible to identify which parts of the signal carry information about boundary geometry and which are dominated by other structures along the path.</p>
-            <p>The approach is useful for testing the resolving power of different seismic phases and for quantifying how uncertainty in one structural component propagates into inferences about the deep mantle.</p>
-
-            <figure class="research-figure">
-              <img src="images/research-cmb.jpg" alt="Core-mantle boundary waveform sensitivity and seismic interactions" loading="lazy" />
-              <figcaption>Core–mantle boundary waveforms provide a sensitive probe of deep-Earth structure and boundary complexity.</figcaption>
-            </figure>
-
-            <div class="related-work">
-              <h3>Related publications</h3>
-              <ul class="reference-list">
-                <li><strong>Koroni, M.</strong>, Borgeaud, A., Fichtner, A., Deschamps, F. (2023). <em>An analysis of core–mantle-boundary-related seismic waves using full-waveform modelling and adjoint methods.</em> Geophysical Journal International. <a href="https://doi.org/10.1093/gji/ggac389" target="_blank" rel="noopener noreferrer">DOI</a></li>
-              </ul>
-            </div>
-          </div>
-        </details>
-
-        <details class="research-item">
-          <summary class="research-title">
-            <span class="research-icon">+</span>
-            <h2>Surface topography and basin effects</h2>
-          </summary>
-          <div class="research-content">
-            <p>Local site response is shaped by the interaction between shallow sediments, topography and the underlying regional crustal structure. These effects are most pronounced in valleys and mountain settings, where 3D geometry and basin depth strongly modulate shaking.</p>
-            <p>In the Swiss Alps and similar settings, the relationship between basin structure, surface topography and seismic amplification is investigated using high-resolution 3D simulations and dense observational networks.</p>
-            <p>These studies aim to identify which features of the near-surface geology and valley geometry are most important in governing amplitude, duration and polarization of ground motion.</p>
-
-            <figure class="research-figure">
-              <img src="images/research-rhone-valley.jpg" alt="Alpine valley ground-motion simulation with 3D topography and basin structure" loading="lazy" />
-              <figcaption>Simulated ground motion in an Alpine valley showing the combined effect of 3D basin structure, sedimentary geometry and surface topography.</figcaption>
-            </figure>
-
-            <div class="related-work">
-              <h3>Related publications</h3>
-              <ul class="reference-list">
-                <li><strong>Koroni, M.</strong>, Ermert, L. A., Bergamo, P., Sunny, J., Fäh, D. (2026). <em>Frequency- and Component-Dependent Topographic Effects in Alpine Valleys Using 3D Physics-Based Simulations.</em> Bulletin of the Seismological Society of America. <a href="https://doi.org/10.1785/0120260143" target="_blank" rel="noopener noreferrer">DOI</a></li>
-              </ul>
-            </div>
-          </div>
-        </details>
-
-        <details class="research-item">
-          <summary class="research-title">
-            <span class="research-icon">+</span>
-            <h2>Physics-based ground motion and seismic hazard</h2>
-          </summary>
-          <div class="research-content">
-            <p>Large-scale numerical simulations provide a direct route to connect crustal structure to the spatial variation of shaking. This is particularly relevant for areas where the geologic setting is complex and standard empirical ground-motion models may not fully capture the controlling physics.</p>
-            <p>My work extends from forward wave propagation to the interpretation of observed ground motions, with a focus on identifying the structural drivers of amplitude variability and predicting realistic shaking patterns across regions.</p>
-            <p>The goal is not only to simulate strong motions, but to determine which features of the Earth need to be known for robust hazard assessment and which simplifications are scientifically justifiable.</p>
-
-            <div class="related-work">
-              <h3>Related work</h3>
-              <ul class="reference-list">
-                <li>Physics-based ground-motion modelling in the Swiss Alps and active tectonic regions</li>
-                <li>Regional simulation workflows using high-performance computing resources</li>
-                <li>Coupling of crustal structure, site effects and probabilistic seismic hazard assessment</li>
-              </ul>
-            </div>
-          </div>
-        </details>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    © <span id="year">2026</span> Maria Koroni. Academic portfolio built for clarity and performance.
-  </footer>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>

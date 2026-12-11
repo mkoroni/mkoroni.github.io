@@ -1,478 +1,154 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Maria Koroni | Computational Seismology</title>
-  <meta name="description"
-        content="Maria Koroni, Senior Scientist at the Swiss Seismological Service, ETH Zürich. Research in seismic wave propagation, Earth structure and earthquake ground motion." />
-
-  <style>
-    :root {
-      --ink: #20343d;
-      --muted: #516770;
-      --accent: #315f70;
-      --paper: #fafbf9;
-      --line: #d7e0e1;
-      --width: 1120px;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      color: var(--ink);
-      background: var(--paper);
-      font-family: system-ui, -apple-system, BlinkMacSystemFont,
-                   "Segoe UI", sans-serif;
-      font-size: 16px;
-      line-height: 1.7;
-    }
-
-    a {
-      color: var(--accent);
-      text-underline-offset: 0.25em;
-      text-decoration-thickness: 1px;
-    }
-
-    a:hover {
-      color: #172e38;
-    }
-
-    a:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 5px;
-    }
-
-    .nav {
-      max-width: var(--width);
-      margin: auto;
-      padding: 24px 28px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-    }
-
-    .brand {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.3rem;
-      text-decoration: none;
-      color: var(--ink);
-      white-space: nowrap;
-    }
-
-    .nav-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px 24px;
-      font-size: 0.88rem;
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--muted);
-    }
-
-    .nav-links a:hover {
-      text-decoration: underline;
-    }
-
-    .hero {
-      position: relative;
-      isolation: isolate;
-      border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-    }
-
-    .hero::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: -2;
-      background: url("images/iceland.jpg") center 57% / cover no-repeat;
-    }
-
-    /* This overlay fades the photograph without fading the text.
-       Lower the opacity values to make the photograph stronger. */
-    .hero::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: -1;
-      background: linear-gradient(
-        90deg,
-        rgba(250, 251, 249, 0.93) 0%,
-        rgba(250, 251, 249, 0.85) 46%,
-        rgba(250, 251, 249, 0.65) 100%
-      );
-    }
-
-    .hero-inner {
-      max-width: var(--width);
-      margin: auto;
-      padding: 76px 28px 80px;
-      display: grid;
-      grid-template-columns: minmax(0, 1.65fr) minmax(250px, 0.85fr);
-      gap: 70px;
-      align-items: start;
-    }
-
-    .eyebrow {
-      margin: 0 0 19px;
-      font-size: 0.76rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--accent);
-      font-weight: 600;
-    }
-
-    h1, h2, h3 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-weight: 400;
-      line-height: 1.18;
-    }
-
-    h1 {
-      font-size: clamp(3.1rem, 6vw, 4.8rem);
-      letter-spacing: -0.045em;
-      margin: 0 0 20px;
-    }
-
-    .affiliation {
-      font-size: 1rem;
-      color: var(--muted);
-      margin: 0 0 25px;
-    }
-
-    .lede {
-      font-size: 1.17rem;
-      line-height: 1.8;
-      margin: 0;
-      max-width: 620px;
-    }
-
-    .hero-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px 25px;
-      margin-top: 28px;
-      font-size: 0.92rem;
-    }
-
-    .hero-card {
-      padding-top: 7px;
-    }
-
-    .portrait {
-      display: block;
-      width: 146px;
-      height: 174px;
-      object-fit: cover;
-      margin: 0 0 24px;
-      border: 4px solid rgba(255, 255, 255, 0.7);
-    }
-
-    .quick-facts {
-      margin: 0;
-      padding: 0;
-      list-style: none;
-      font-size: 0.9rem;
-    }
-
-    .quick-facts li {
-      border-top: 1px solid rgba(64, 90, 100, 0.22);
-      padding: 15px 0;
-    }
-
-    .quick-facts strong {
-      display: block;
-      font-weight: 600;
-      font-size: 0.77rem;
-      color: var(--muted);
-      margin-bottom: 4px;
-    }
-
-    .content {
-      max-width: var(--width);
-      margin: auto;
-      padding: 58px 28px 65px;
-    }
-
-    .section-head {
-      display: grid;
-      grid-template-columns: 1fr 1.7fr;
-      gap: 70px;
-      margin-bottom: 43px;
-    }
-
-    h2 {
-      font-size: 2rem;
-      letter-spacing: -0.025em;
-      margin: 0;
-    }
-
-    .section-head p {
-      margin: 0;
-      color: var(--muted);
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 35px;
-    }
-
-    .card {
-      padding: 23px 0 0;
-      border-top: 1px solid var(--line);
-    }
-
-    h3 {
-      margin: 0 0 13px;
-      font-size: 1.5rem;
-    }
-
-    .card p {
-      color: var(--muted);
-      margin: 0 0 19px;
-      font-size: 0.95rem;
-    }
-
-    .card > a {
-      font-size: 0.86rem;
-    }
-
-    footer {
-      max-width: var(--width);
-      margin: auto;
-      padding: 23px 28px 30px;
-      border-top: 1px solid var(--line);
-      font-size: 0.78rem;
-      color: var(--muted);
-      display: flex;
-      justify-content: space-between;
-      gap: 18px;
-      flex-wrap: wrap;
-    }
-
-    @media (max-width: 850px) {
-      .hero-inner {
-        gap: 36px;
-        grid-template-columns: minmax(0, 1.5fr) minmax(220px, 1fr);
-        padding-top: 55px;
-      }
-
-      .nav {
-        align-items: flex-start;
-      }
-
-      .nav-links {
-        gap: 8px 15px;
-        justify-content: flex-end;
-      }
-
-      .section-head {
-        gap: 35px;
-      }
-    }
-
-    @media (max-width: 640px) {
-      .nav {
-        flex-direction: column;
-        gap: 14px;
-        padding: 20px 23px;
-      }
-
-      .nav-links {
-        justify-content: flex-start;
-        font-size: 0.83rem;
-      }
-
-      .hero-inner {
-        grid-template-columns: 1fr;
-        gap: 34px;
-        padding: 44px 23px;
-      }
-
-      .hero::after {
-        background: rgba(250, 251, 249, 0.85);
-      }
-
-      .lede {
-        font-size: 1.06rem;
-      }
-
-      .hero-card {
-        padding: 0;
-      }
-
-      .portrait {
-        width: 120px;
-        height: 144px;
-      }
-
-      .content {
-        padding: 39px 23px;
-      }
-
-      .section-head {
-        grid-template-columns: 1fr;
-        gap: 18px;
-        margin-bottom: 30px;
-      }
-
-      .grid {
-        grid-template-columns: 1fr;
-        gap: 25px;
-      }
-
-      footer {
-        margin: 0 23px;
-        padding: 20px 0;
-      }
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maria Koroni | Computational Seismology &amp; Ground-Motion Modelling</title>
+  <meta name="description" content="Maria Koroni is a Senior Scientist and Lecturer at ETH Zürich. Her research combines computational seismology, physics-based ground-motion modelling, 3D Earth models, digital twins and high-performance computing.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
 </head>
-
 <body>
-  <header class="site-header">
-    <nav class="nav" aria-label="Main navigation">
-      <a class="brand" href="index.html" aria-current="page">
-        Maria Koroni
-      </a>
 
-      <div class="nav-links">
-        <a href="research.html">Research</a>
-        <a href="students.html">Students &amp; Projects</a>
-        <a href="publications.html">Publications</a>
-        <a href="cv.html">CV</a>
-        <a href="contact.html">Contact</a>
-      </div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-current="page">Maria Koroni</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="teaching.html">Teaching &amp; students</a>
+      <a href="cv.html">CV</a>
+      <a href="contact.html">Contact</a>
     </nav>
-  </header>
+  </div>
+</header>
 
-  <main>
-    <section class="hero" aria-labelledby="intro-title">
-      <div class="hero-inner">
-        <div class="hero-content">
-          <p class="eyebrow">Computational seismology</p>
+<main>
+  <section class="wrap hero">
+    <div class="hero-text">
+      <p class="eyebrow">Swiss Seismological Service · ETH Zürich</p>
+      <h1>Maria Koroni</h1>
+      <p class="lede">Senior Scientist and Lecturer at ETH Zürich. I work on computational seismology and physics-based modelling of earthquake ground motion, combining 3D Earth models, seismic observations and high-performance computing to understand how geological structure shapes seismic waves and the shaking they produce.</p>
+      <div class="btn-row">
+        <a class="btn primary" href="mailto:maria.koroni@sed.ethz.ch">Email me</a>
+        <a class="btn" href="https://scholar.google.com/citations?hl=en&amp;user=0a-Fe3cAAAAJ">Google Scholar</a>
+        <a class="btn" href="https://orcid.org/0000-0003-3070-2356">ORCID</a>
+      </div>
+    </div>
+    <figure>
+      <img src="images/rhone-valley-simulation.jpg" alt="3D spectral-element simulation of ground displacement in an Alpine valley" width="1600" height="900">
+      <figcaption>Simulated ground displacement, Rhône Valley (3D spectral-element model)</figcaption>
+    </figure>
+  </section>
 
-          <h1 id="intro-title">Maria Koroni</h1>
+  <div class="wrap trace" aria-hidden="true">
+    <svg viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true"><polyline fill="none" stroke="#F2A541" stroke-width="1.3" stroke-linejoin="round" points="0,40.2 3,40.2 6,39.7 9,39.5 12,40.2 15,40.3 18,39.5 21,39.7 24,40.6 27,40.1 30,39.7 33,40.1 36,40.4 39,40.1 42,39.5 45,40.2 48,40.4 51,40.1 54,39.6 57,40.2 60,40.4 63,39.5 66,39.6 69,40.4 72,40.2 75,39.6 78,39.7 81,40.3 84,40.4 87,39.5 90,40.1 93,40.5 96,40.0 99,39.5 102,40.1 105,40.5 108,39.7 111,39.7 114,40.2 117,40.5 120,39.9 123,39.5 126,40.1 129,40.4 132,39.8 135,39.7 138,40.6 141,40.3 144,39.5 147,40.1 150,40.4 153,40.2 156,39.6 159,39.8 162,40.5 165,39.6 168,39.5 171,40.2 174,40.3 177,39.5 180,39.6 183,40.1 186,40.4 189,39.8 192,39.7 195,40.2 198,40.4 201,39.7 204,39.9 207,40.4 210,40.1 213,39.4 216,40.0 219,40.4 222,40.0 225,39.7 228,39.9 231,40.4 234,39.8 237,39.5 240,40.5 243,40.4 246,39.8 249,39.7 252,40.3 255,40.1 258,39.4 261,40.0 264,40.4 267,42.3 270,34.6 273,37.2 276,46.1 279,34.7 282,35.2 285,39.6 288,45.6 291,35.9 294,36.3 297,44.7 300,46.1 303,34.0 306,37.7 309,43.0 312,44.1 315,35.4 318,37.0 321,43.8 324,42.4 327,35.2 330,37.5 333,43.7 336,40.5 339,37.3 342,42.8 345,44.2 348,38.8 351,38.1 354,40.7 357,43.2 360,38.9 363,36.6 366,41.8 369,41.8 372,37.4 375,38.7 378,41.8 381,40.8 384,38.1 387,38.7 390,42.4 393,40.5 396,37.5 399,39.3 402,41.8 405,38.8 408,38.0 411,41.5 414,41.5 417,38.8 420,38.5 423,41.4 426,40.9 429,38.6 432,39.1 435,41.3 438,41.1 441,39.1 444,38.9 447,41.7 450,40.7 453,38.9 456,40.8 459,41.6 462,39.9 465,39.1 468,40.0 471,41.0 474,39.8 477,39.5 480,40.8 483,41.0 486,39.1 489,38.8 492,41.3 495,40.7 498,39.3 501,39.6 504,41.1 507,35.1 510,14.3 513,42.4 516,56.7 519,31.6 522,13.6 525,51.8 528,65.5 531,41.0 534,23.1 537,56.2 540,54.9 543,27.2 546,25.1 549,46.6 552,51.8 555,23.5 558,34.4 561,52.1 564,46.6 567,22.4 570,33.0 573,51.5 576,32.6 579,21.4 582,42.1 585,56.4 588,36.0 591,28.1 594,46.1 597,51.8 600,36.5 603,29.8 606,46.2 609,42.3 612,31.7 615,31.8 618,49.0 621,48.4 624,28.0 627,33.6 630,50.8 633,46.0 636,28.3 639,38.1 642,49.5 645,41.5 648,31.7 651,42.5 654,48.3 657,30.8 660,33.5 663,45.9 666,40.7 669,30.1 672,30.3 675,50.0 678,40.7 681,33.0 684,38.1 687,49.9 690,39.3 693,31.0 696,38.7 699,47.4 702,41.8 705,32.3 708,44.8 711,45.1 714,33.0 717,34.1 720,44.7 723,42.7 726,37.5 729,38.3 732,48.3 735,42.6 738,33.2 741,40.4 744,45.1 747,42.8 750,34.6 753,40.7 756,44.9 759,37.3 762,35.4 765,42.2 768,44.2 771,36.0 774,37.5 777,40.6 780,42.6 783,36.7 786,34.8 789,43.2 792,44.0 795,36.0 798,40.3 801,45.1 804,42.6 807,36.5 810,37.5 813,44.0 816,41.1 819,35.0 822,38.6 825,42.4 828,36.2 831,38.1 834,41.7 837,41.1 840,37.8 843,37.6 846,42.0 849,43.2 852,37.7 855,38.9 858,43.9 861,39.1 864,35.9 867,41.5 870,42.5 873,38.9 876,36.9 879,40.0 882,41.7 885,39.0 888,36.7 891,42.4 894,41.8 897,38.0 900,37.8 903,41.7 906,41.4 909,36.6 912,38.9 915,41.6 918,41.0 921,38.0 924,39.8 927,42.3 930,40.2 933,37.8 936,39.3 939,41.3 942,39.2 945,38.7 948,40.4 951,42.0 954,37.6 957,39.4 960,40.6 963,40.4 966,38.6 969,38.5 972,42.4 975,39.6 978,38.8 981,39.6 984,42.0 987,39.7 990,38.1 993,39.1 996,42.2 999,39.3 1002,38.4 1005,41.1 1008,41.4 1011,39.0 1014,38.7 1017,41.0 1020,41.4 1023,38.2 1026,39.8 1029,40.9 1032,39.8 1035,39.0 1038,39.5 1041,41.3 1044,39.8 1047,38.9 1050,39.8 1053,41.2 1056,39.1 1059,38.8 1062,41.0 1065,40.8 1068,39.7 1071,38.4 1074,40.7 1077,41.2 1080,38.6 1083,38.9 1086,41.0 1089,40.8 1092,39.3 1095,40.2 1098,41.5 1101,39.6 1104,38.7 1107,40.2 1110,41.1 1113,40.0 1116,39.1 1119,40.0 1122,40.6 1125,39.2 1128,38.8 1131,40.9 1134,41.1 1137,39.2 1140,39.1 1143,40.8 1146,40.7 1149,39.2 1152,39.3 1155,40.9 1158,39.9 1161,39.2 1164,40.5 1167,41.0 1170,40.1 1173,39.0 1176,40.7 1179,40.5 1182,39.9 1185,39.4 1188,40.3 1191,40.8 1194,39.3 1197,39.6 1200,41.0"/></svg>
+  </div>
 
-          <p class="affiliation">
-            Senior Scientist<br />
-            Swiss Seismological Service · ETH Zürich
-          </p>
-
-          <p class="lede">
-            I study how seismic waves travel through the Earth and how
-            geological structure affects earthquake ground motion.
-            My research combines seismic imaging, numerical wave propagation
-            and earthquake observations to understand the physical causes
-            of shaking and its variability.
-          </p>
-
-          <div class="hero-links">
-            <a href="research.html">Research</a>
-            <a href="publications.html">Publications</a>
-            <a href="mailto:maria.koroni@sed.ethz.ch">Email</a>
-          </div>
+  <section class="wrap section" aria-labelledby="research-title">
+    <div class="section-title">
+      <h2 id="research-title">Research</h2>
+      <p>From global Earth structure to earthquake shaking in Alpine valleys, my research uses seismic wave physics and high-fidelity numerical simulations to understand how the Earth shapes the signals recorded at the surface.</p>
+    </div>
+    <div class="cards">
+      <a class="card" href="research.html#topography">
+        <img class="cover" src="images/rhone-valley-simulation.jpg" alt="Simulated ground motion in an Alpine valley" loading="lazy" style="object-position: 40% 30%">
+        <div class="card-body">
+          <span class="tag">01 · Ground motion</span>
+          <h3>Topography and basin effects</h3>
+          <p>3D simulations of shaking in Alpine valleys, focused on the Rhône Valley: what comes from the sediments, and what from the mountains.</p>
         </div>
+      </a>
+      <a class="card" href="research.html#inversion">
+        <img src="images/fig-fwi-dark.jpg" alt="Discontinuity topography over inversion iterations, with misfit curve" loading="lazy">
+        <div class="card-body">
+          <span class="tag">02 · Inversion</span>
+          <h3>Full-waveform modelling and inversion</h3>
+          <p>Spectral-element simulations, adjoint kernels and iterative inversion, using the whole seismogram rather than a few travel times.</p>
+        </div>
+      </a>
+      <a class="card" href="research.html#discontinuities">
+        <img class="cover" src="images/fig-kernels-dark.jpg" alt="Sensitivity kernels of SS precursors" loading="lazy" style="object-position: top">
+        <div class="card-body">
+          <span class="tag">03 · 410 / 660 km</span>
+          <h3>Mantle discontinuities</h3>
+          <p>How SS and PP precursors respond to topography on the 410 and 660 km boundaries, and where linear interpretations break down.</p>
+        </div>
+      </a>
+      <a class="card" href="research.html#cmb">
+        <img src="images/fig-cmb-dark.jpg" alt="Wavefield snapshots of core–mantle boundary phases" loading="lazy">
+        <div class="card-body">
+          <span class="tag">04 · Deep Earth</span>
+          <h3>Core–mantle boundary waveforms</h3>
+          <p>Which parts of a deep-diving signal carry information about the boundary, and which come from structure along the way.</p>
+        </div>
+      </a>
+    </div>
+  </section>
 
-        <aside class="hero-card" aria-label="Academic information">
-          <img
-            class="portrait"
-            src="images/mariaK10.jpg"
-            alt="Portrait of Maria Koroni"
-            width="146"
-            height="174"
-          />
+  <section class="wrap section" aria-labelledby="pubs-title" style="padding-top: 24px">
+    <div class="section-title">
+      <h2 id="pubs-title">Latest publications</h2>
+      <a href="publications.html" style="font-weight: 500">All publications →</a>
+    </div>
+    <ol class="pub-list">
+      <li>
+        <span class="pub-year">2026</span>
+        <div>
+          <a class="pub-title" href="https://doi.org/10.1785/0120260143">Frequency- and component-dependent topographic effects in Alpine valleys using 3D physics-based simulations</a>
+          <p class="pub-meta"><strong>M. Koroni</strong>, L. A. Ermert, P. Bergamo, J. Sunny, D. Fäh — <em>Bulletin of the Seismological Society of America</em></p>
+        </div>
+      </li>
+      <li>
+        <span class="pub-year">2024</span>
+        <div>
+          <a class="pub-title" href="https://doi.org/10.1029/2023JB027012">High-resolution mantle transition zone imaging using multi-dimensional reconstruction of SS precursors</a>
+          <p class="pub-meta">Y. A. S. Innocent Oboué, Y. Chen, J. Wang, X. Jiang, R. M. H. Dokht, Y. J. Gu, <strong>M. Koroni</strong>, Y. Chen — <em>Journal of Geophysical Research: Solid Earth</em></p>
+        </div>
+      </li>
+      <li>
+        <span class="pub-year">2024</span>
+        <div>
+          <a class="pub-title" href="https://arxiv.org/abs/2410.19343">High resolution seismic waveform generation using denoising diffusion</a>
+          <p class="pub-meta">K. H. Palgunadi, A. Bergmeister, A. Bosisio, L. Ermert, <strong>M. Koroni</strong>, N. Perraudin, S. Dirmeier, M.-A. Meier — <em>arXiv preprint</em></p>
+        </div>
+      </li>
+    </ol>
+  </section>
 
-          <ul class="quick-facts">
-            <li>
-              <strong>Research interests</strong>
-              Seismic wave physics, Earth structure and
-              ground-motion modelling
-            </li>
-
-            <li>
-              <strong>Teaching</strong>
-              Probabilistic Seismic Hazard Analysis (MSc)
-            </li>
-
-            <li>
-              <strong>ORCID</strong>
-              <a href="https://orcid.org/0000-0003-3070-2356"
-                 target="_blank"
-                 rel="noopener noreferrer">
-                0000-0003-3070-2356
-              </a>
-            </li>
-          </ul>
-        </aside>
+  <section class="band">
+    <div class="wrap section split">
+      <h2>Teaching &amp; students</h2>
+      <div>
+        <span class="tag">Teaching</span>
+        <p>Lecturer in Probabilistic Seismic Hazard Analysis (PSHA) in the MSc programme in Engineering Seismology at ETH Zürich.</p>
       </div>
-    </section>
-
-    <section class="content" aria-labelledby="research-heading">
-      <div class="section-head">
-        <h2 id="research-heading">
-          Earth structure<br />
-          and earthquake shaking
-        </h2>
-
-        <p>
-          How do variations in Earth structure redistribute seismic energy?
-          Which structural features matter for ground-motion prediction?
-          I investigate these questions through full-waveform modelling,
-          tomography and sensitivity analysis, with a focus on crustal
-          structure, sedimentary basins and topography.
-        </p>
+      <div>
+        <span class="tag">Supervision</span>
+        <p>Postdocs, PhD, MSc and BSc students in seismic imaging, wave propagation and ground motion.</p>
+        <a href="teaching.html">Students and projects →</a>
       </div>
+    </div>
+  </section>
+</main>
 
-      <div class="grid">
-        <article class="card">
-          <h3>Research</h3>
-          <p>
-            Numerical simulations and seismic observations to investigate
-            wave propagation in heterogeneous Earth models and the
-            physical controls on ground motion.
-          </p>
-          <a href="research.html">Research topics →</a>
-        </article>
-
-        <article class="card">
-          <h3>Teaching &amp; supervision</h3>
-          <p>
-            Teaching in seismic hazard analysis and student projects on
-            seismic imaging, wave propagation and earthquake ground motion.
-          </p>
-          <a href="students.html">Students and projects →</a>
-        </article>
-
-        <article class="card">
-          <h3>Publications</h3>
-          <p>
-            Journal articles on computational seismology, waveform
-            sensitivity, Earth structure and physics-based
-            ground-motion modelling.
-          </p>
-          <a href="publications.html">Publication list →</a>
-        </article>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <a class="big-email" href="mailto:maria.koroni@sed.ethz.ch">maria.koroni@sed.ethz.ch</a>
+    <div class="bottom">
+      <span>© <span id="year">2026</span> Maria Koroni · Swiss Seismological Service, ETH Zürich</span>
+      <div class="links">
+        <a href="https://scholar.google.com/citations?hl=en&amp;user=0a-Fe3cAAAAJ">Google Scholar</a>
+        <a href="https://orcid.org/0000-0003-3070-2356">ORCID</a>
+        <a href="https://github.com/mkoroni">GitHub</a>
       </div>
-    </section>
-  </main>
+    </div>
+  </div>
+</footer>
 
-  <footer>
-    <span>© <span id="year">2026</span> Maria Koroni</span>
-    <span>Swiss Seismological Service · ETH Zürich</span>
-  </footer>
-
-  <script>
-    document.getElementById("year").textContent =
-      new Date().getFullYear();
-  </script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>

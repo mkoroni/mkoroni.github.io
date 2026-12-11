@@ -1,51 +1,65 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact | Maria Koroni</title>
-  <meta name="description" content="Get in touch with Maria Koroni for collaborations, research inquiries, or speaking engagements." />
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <meta name="description" content="Contact Maria Koroni at the Swiss Seismological Service, ETH Zürich.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
-  <header class="site-header">
-    <nav class="nav" aria-label="Main navigation">
-      <a class="brand" href="index.html">Maria Koroni</a>
-      <div class="nav-links">
-        <a href="research.html">Research</a>
-        <a href="publications.html">Publications</a>
-        <a href="cv.html">CV</a>
-        <a href="teaching.html">Teaching</a>
-        <a href="contact.html" class="active">Contact</a>
-      </div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Maria Koroni</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="teaching.html">Teaching &amp; students</a>
+      <a href="cv.html">CV</a>
+      <a href="contact.html" aria-current="page">Contact</a>
     </nav>
-  </header>
+  </div>
+</header>
 
-  <main>
-    <section>
-      <div class="contact-box">
-        <div>
-          <h2>Get in touch</h2>
-          <p>For collaborations, teaching opportunities, research discussions, or speaking inquiries, I'd love to hear from you. You can also connect through my academic and professional profiles.</p>
-          <div class="socials">
-            <a href="https://github.com/mkoroni" target="_blank">GitHub</a>
-            <a href="https://ch.linkedin.com/in/maria-koroni-80784157" target="_blank">LinkedIn</a>
-            <a href="https://www.researchgate.net/profile/Maria-Koroni" target="_blank">ResearchGate</a>
-            <a href="https://scholar.google.com/citations?hl=en&user=0a-Fe3cAAAAJ" target="_blank">Google Scholar</a>
-            <a href="https://orcid.org" target="_blank">ORCID</a>
-          </div>
-        </div>
-        <a class="button" href="mailto:maria.koroni@sed.ethz.ch">Email Maria</a>
+<main class="wrap">
+  <section class="page-head">
+    <p class="eyebrow">Contact</p>
+    <h1>Get in touch</h1>
+    <p>For collaborations, student projects, research discussions or speaking invitations, email me.</p>
+  </section>
+
+  <section style="padding-bottom: 72px">
+    <a class="big-email" href="mailto:maria.koroni@sed.ethz.ch">maria.koroni@sed.ethz.ch</a>
+    <p style="margin-top: 12px; color: var(--muted)">Swiss Seismological Service, ETH Zürich</p>
+  </section>
+
+  <section style="padding-bottom: 24px">
+    <div class="section-title"><h2>Profiles</h2></div>
+    <ul class="profile-list">
+      <li><a href="https://scholar.google.com/citations?hl=en&amp;user=0a-Fe3cAAAAJ">Google Scholar <span>scholar.google.com</span></a></li>
+      <li><a href="https://orcid.org/0000-0003-3070-2356">ORCID <span>0000-0003-3070-2356</span></a></li>
+      <li><a href="https://www.researchgate.net/profile/Maria-Koroni">ResearchGate <span>researchgate.net</span></a></li>
+      <li><a href="https://ch.linkedin.com/in/maria-koroni-80784157">LinkedIn <span>linkedin.com</span></a></li>
+      <li><a href="https://github.com/mkoroni">GitHub <span>github.com/mkoroni</span></a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-footer" style="padding-top: 40px">
+  <div class="wrap">
+    <div class="bottom" style="margin-top: 0">
+      <span>© <span id="year">2026</span> Maria Koroni · Swiss Seismological Service, ETH Zürich</span>
+      <div class="links">
+        <a href="index.html">Home</a>
       </div>
-    </section>
-  </main>
+    </div>
+  </div>
+</footer>
 
-  <footer>
-    © <span id="year">2026</span> Maria Koroni. Built as a lightweight academic portfolio.
-  </footer>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>

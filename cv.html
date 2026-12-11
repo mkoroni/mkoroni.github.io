@@ -1,419 +1,155 @@
 <!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CV | Maria Koroni</title>
-
-  <meta
-    name="description"
-    content="Curriculum vitae"
-  />
-
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <meta name="description" content="Curriculum vitae of Maria Koroni, Senior Scientist at the Swiss Seismological Service, ETH Zürich.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
 </head>
-
 <body>
 
-  <header class="site-header">
-
-    <nav class="nav" aria-label="Main navigation">
-
-      <a class="brand" href="index.html">
-        Maria Koroni
-      </a>
-
-      <div class="nav-links">
-        <a href="research.html">Research</a>
-        <a href="publications.html">Publications</a>
-
-        <a href="cv.html" class="active" aria-current="page">
-          CV
-        </a>
-
-        <a href="teaching.html">Teaching</a>
-        <a href="contact.html">Contact</a>
-      </div>
-
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Maria Koroni</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="teaching.html">Teaching &amp; students</a>
+      <a href="cv.html" aria-current="page">CV</a>
+      <a href="contact.html">Contact</a>
     </nav>
+  </div>
+</header>
 
-  </header>
+<main class="wrap">
+  <section class="page-head">
+    <p class="eyebrow">CV</p>
+    <h1>Curriculum vitae</h1>
+  </section>
 
+  <section style="padding-bottom: 64px">
+    <div class="section-title"><h2>Academic positions</h2></div>
+    <ul class="timeline">
+      <li>
+        <span class="when">May 2023–present</span>
+        <span class="what"><b>Senior Scientist</b>, Swiss Seismological Service, ETH Zürich. Physics-based ground-motion modelling using spectral-element simulations, advanced numerical methods, high-performance computing and machine-learning techniques.</span>
+      </li>
+      <li>
+        <span class="when">May 2022–present</span>
+        <span class="what"><b>Lecturer</b>, ETH Zürich. Teaching Probabilistic Seismic Hazard Analysis in the Engineering Seismology MSc programme and supervising BSc and MSc research projects.</span>
+      </li>
+      <li>
+        <span class="when">May 2022–Apr 2023</span>
+        <span class="what"><b>Postdoctoral Researcher</b>, Swiss Seismological Service, ETH Zürich. Physics-based simulations, hybrid ground-motion models and computational workflows.</span>
+      </li>
+      <li>
+        <span class="when">Jun 2018–Dec 2021</span>
+        <span class="what"><b>Postdoctoral Researcher</b>, Seismology and Wave Physics Group, ETH Zürich. Global waveform simulations and inversion methods for deep-Earth imaging.</span>
+      </li>
+      <li>
+        <span class="when">Mar 2014–Jul 2018</span>
+        <span class="what"><b>PhD Researcher in Computational Seismology</b>, Utrecht University. Full-waveform and adjoint methods for imaging global mantle discontinuities.</span>
+      </li>
+    </ul>
+  </section>
 
-  <main>
+  <section style="padding-bottom: 64px">
+    <div class="section-title"><h2>Education</h2></div>
+    <ul class="timeline">
+      <li>
+        <span class="when">2018</span>
+        <span class="what"><b>PhD in Computational Seismology</b>, Utrecht University, the Netherlands. Thesis: <em>Studying Global Discontinuities Using Full-Waveforms</em>.</span>
+      </li>
+      <li>
+        <span class="when">2014</span>
+        <span class="what"><b>MSc in Geophysics</b>, Utrecht University, the Netherlands. Thesis: <em>Topography of Upper-Mantle Discontinuities and SS Precursors</em>.</span>
+      </li>
+      <li>
+        <span class="when">2011</span>
+        <span class="what"><b>BSc in Earth Science</b>, Aristotle University of Thessaloniki, Greece. Thesis: <em>Geoelectrical Analysis of the Milos Geothermal Field</em>.</span>
+      </li>
+    </ul>
+  </section>
 
-    <section class="cv-page">
+  <section style="padding-bottom: 24px">
+    <div class="cv-grid">
+      <article class="panel">
+        <h2>Career breaks</h2>
+        <dl>
+          <dt>Jul–Nov 2024</dt><dd>Maternity leave</dd>
+        </dl>
+      </article>
 
-      <div class="section-head">
+      <article class="panel">
+        <h2>Academic service</h2>
+        <ul>
+          <li>Reviewer for <em>Nature Communications</em>, <em>Geophysical Journal International</em>, <em>Geophysical Research Letters</em>, <em>Journal of Geophysical Research: Solid Earth</em>, <em>Earth and Planetary Science Letters</em>, <em>Geochemistry, Geophysics, Geosystems</em> and the <em>Bulletin of the Seismological Society of America</em></li>
+          <li>Proposal evaluator for the U.S. National Science Foundation</li>
+          <li>Speaker at public science-engagement events and international scientific conferences</li>
+        </ul>
+      </article>
 
-        <p class="eyebrow">
-          CV
-        </p>
+      <article class="panel">
+        <h2>Technical skills</h2>
+        <dl>
+          <dt>Programming</dt><dd>Python, MATLAB, Fortran, Shell, LaTeX, C, HTML</dd>
+          <dt>Software</dt><dd>GMT, ParaView, Cubit, SPECFEM3D, Salvus, SW4</dd>
+          <dt>HPC</dt><dd>CSCS Piz Daint, vClusters on Alps, Euler (ETH Zürich), parallel computing, scientific visualisation, cloud-based modelling</dd>
+        </dl>
+      </article>
 
-        <h1>
-          Curriculum vitae
-        </h1>
+      <article class="panel">
+        <h2>Certifications and training</h2>
+        <dl>
+          <dt>2024</dt><dd>Agile Project Management, Google Career Certificates</dd>
+          <dt>2021</dt><dd>Leadership Essentials, ETH Zürich</dd>
+          <dt>2021</dt><dd>Multi-GPU Training with TensorFlow, CSCS</dd>
+          <dt>2020</dt><dd>Project Management in Research, ETH Zürich</dd>
+        </dl>
+      </article>
 
-        <p>
-         
-        </p>
+      <article class="panel">
+        <h2>Languages</h2>
+        <dl>
+          <dt>Greek</dt><dd>Native</dd>
+          <dt>English</dt><dd>C2, fluent</dd>
+          <dt>German</dt><dd>C1, advanced</dd>
+          <dt>French</dt><dd>B1, intermediate</dd>
+          <dt>Dutch</dt><dd>A2/B1, basic</dd>
+        </dl>
+      </article>
 
+      <article class="panel">
+        <h2>Additional education and experience</h2>
+        <dl>
+          <dt>2011–2012</dt><dd>Study transition period after completing the BSc degree.</dd>
+          <dt>2011</dt><dd>Enrolled in the MSc programme in Computational Physics at Aristotle University of Thessaloniki; withdrew after accepting an offer for the MSc in Geophysics at Utrecht University.</dd>
+          <dt>2011</dt><dd>Volunteer, 2011 Population and Housing Census, Hellenic Statistical Authority (ELSTAT), Greece.</dd>
+        </dl>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <a class="big-email" href="mailto:maria.koroni@sed.ethz.ch">maria.koroni@sed.ethz.ch</a>
+    <div class="bottom">
+      <span>© <span id="year">2026</span> Maria Koroni · Swiss Seismological Service, ETH Zürich</span>
+      <div class="links">
+        <a href="https://scholar.google.com/citations?hl=en&amp;user=0a-Fe3cAAAAJ">Google Scholar</a>
+        <a href="https://orcid.org/0000-0003-3070-2356">ORCID</a>
+        <a href="https://github.com/mkoroni">GitHub</a>
       </div>
-
-
-      <div class="cv-grid">
-
-
-        <!-- Academic positions -->
-
-        <article class="card wide">
-
-          <h2>
-            Academic positions
-          </h2>
-
-          <ul class="timeline">
-
-            <li>
-              <strong>May 2023–present</strong>
-
-              <span>
-                <b>Senior Scientist</b>,
-                Swiss Seismological Service, ETH Zürich.
-                Physics-based ground-motion modelling using spectral-element
-                simulations, advanced numerical methods, high-performance
-                computing, and machine-learning techniques.
-              </span>
-            </li>
-
-            <li>
-              <strong>May 2022–present</strong>
-
-              <span>
-                <b>Lecturer</b>,
-                ETH Zürich.
-                Teaching Probabilistic Seismic Hazard Analysis within the
-                Engineering Seismology MSc programme and supervising BSc and
-                MSc research projects.
-              </span>
-            </li>
-
-            <li>
-              <strong>May 2022–April 2023</strong>
-
-              <span>
-                <b>Postdoctoral Researcher</b>,
-                Swiss Seismological Service, ETH Zürich.
-                Development of physics-based simulations, hybrid ground-motion
-                models, and computational workflows.
-              </span>
-            </li>
-
-            <li>
-              <strong>June 2018–December 2021</strong>
-
-              <span>
-                <b>Postdoctoral Researcher</b>,
-                Seismology and Wave Physics Group, ETH Zürich.
-                Global waveform simulations and inversion methods for
-                deep-Earth imaging.
-              </span>
-            </li>
-
-            <li>
-              <strong>March 2014–July 2018</strong>
-
-              <span>
-                <b>PhD Researcher in Computational Seismology</b>,
-                Utrecht University.
-                Development of full-waveform and adjoint methods for imaging
-                global mantle discontinuities.
-              </span>
-            </li>
-
-          </ul>
-
-        </article>
-
-
-        <!-- Career breaks -->
-
-        <article class="card wide">
-
-          <h2>
-            Career breaks
-          </h2>
-
-          <ul class="timeline">
-
-            <li>
-              <strong>July–November 2024</strong>
-
-              <span>
-                Maternity leave.
-              </span>
-            </li>
-
-            
-              </span>
-            </li>
-
-          </ul>
-
-        </article>
-
-
-        <!-- Education -->
-
-        <article class="card">
-
-          <h2>
-            Education
-          </h2>
-
-          <ul class="timeline">
-
-            <li>
-              <strong>2018</strong>
-
-              <span>
-                <b>PhD in Computational Seismology</b>,
-                Utrecht University, the Netherlands.
-                Thesis:
-                <em>
-                  Studying Global Discontinuities Using Full-Waveforms
-                </em>.
-              </span>
-            </li>
-
-            <li>
-              <strong>2014</strong>
-
-              <span>
-                <b>MSc in Geophysics</b>,
-                Utrecht University, the Netherlands.
-                Thesis:
-                <em>
-                  Topography of Upper-Mantle Discontinuities and SS Precursors
-                </em>.
-              </span>
-            </li>
-
-            <li>
-              <strong>2011</strong>
-
-              <span>
-                <b>BSc in Earth Science</b>,
-                Aristotle University of Thessaloniki, Greece.
-                Thesis:
-                <em>
-                  Geoelectrical Analysis of the Milos Geothermal Field
-                </em>.
-              </span>
-            </li>
-
-          </ul>
-
-        </article>
-
-
-        <!-- Academic service -->
-
-        <article class="card">
-
-          <h2>
-            Academic service
-          </h2>
-
-          <ul class="compact-list">
-
-            <li>
-              Reviewer for
-              <em>Nature Communications</em>,
-              <em>Geophysical Journal International</em>,
-              <em>Geophysical Research Letters</em>,
-              <em>Journal of Geophysical Research: Solid Earth</em>,
-              <em>Earth and Planetary Science Letters</em>,
-              <em>Geochemistry, Geophysics, Geosystems</em>,
-              and the
-              <em>Bulletin of the Seismological Society of America</em>
-            </li>
-
-            <li>
-              Proposal evaluator for the U.S. National Science Foundation
-            </li>
-
-            <li>
-              Speaker at public science-engagement events and international
-              scientific conferences
-            </li>
-
-          </ul>
-
-        </article>
-
-
-        <!-- Additional education and experience -->
-
-        <article class="card">
-
-          <h2>
-            Additional education and experience
-          </h2>
-
-          <ul class="timeline">
-
-            <li>
-              <strong>2011–2012</strong>
-
-              <span>
-                Study transition period following completion of the BSc degree.
-              </span>
-            </li>
-
-            <li>
-              <strong>2011</strong>
-
-              <span>
-                Enrolled in the MSc programme in Computational Physics at
-                Aristotle University of Thessaloniki; withdrew after enrolment
-                upon accepting an offer for the MSc in Geophysics at Utrecht
-                University.
-              </span>
-            </li>
-
-            <li>
-              <strong>2011</strong>
-
-              <span>
-                Volunteer, 2011 Population and Housing Census,
-                Hellenic Statistical Authority (ELSTAT), Greece.
-              </span>
-            </li>
-
-          </ul>
-
-        </article>
-
-
-        <!-- Technical skills -->
-
-        <article class="card">
-
-          <h2>
-            Technical skills
-          </h2>
-
-          <div class="skill-lines">
-
-            <div>
-              <strong>Programming</strong>
-
-              <span>
-                Python, MATLAB, Fortran, Shell, LaTeX, C, HTML
-              </span>
-            </div>
-
-            <div>
-              <strong>Applications</strong>
-
-              <span>
-                GMT, ParaView, Cubit, SPECFEM3D, Salvus, SW4
-              </span>
-            </div>
-
-            <div>
-              <strong>HPC</strong>
-
-              <span>
-                CSCS Piz Daint, vClusters on Alps, Euler ETHZ,
-                parallel computing, scientific visualisation, and
-                cloud-based modelling
-              </span>
-            </div>
-
-          </div>
-
-        </article>
-
-
-        <!-- Certifications -->
-
-        <article class="card">
-
-          <h2>
-            Certifications and training
-          </h2>
-
-          <ul class="compact-list">
-            <li>
-              2024 — Agile Project Management,
-              Google Career Certificates
-            </li>
-
-            <li>
-              2021 — Leadership Essentials,
-              ETH Zürich
-            </li>
-
-            <li>
-              2021 — Multi-GPU Training with TensorFlow,
-              CSCS
-            </li>
-
-            <li>
-              2020 — Project Management in Research,
-              ETH Zürich
-            </li>
-          </ul>
-
-        </article>
-
-
-        <!-- Languages -->
-
-        <article class="card">
-
-          <h2>
-            Languages
-          </h2>
-
-          <ul class="compact-list">
-            <li>Greek — native</li>
-            <li>English — C2, fluent</li>
-            <li>German — C1, advanced</li>
-            <li>French — B1, intermediate</li>
-            <li>Dutch — A2/B1, basic</li>
-          </ul>
-
-        </article>
-
-      </div>
-
-    </section>
-
-  </main>
-
-
-  <footer class="site-footer">
-
-    <p>
-      © <span id="year">2026</span> Maria Koroni.
-    </p>
-
-  </footer>
-
-
-  <script>
-    const yearElement = document.getElementById("year");
-
-    if (yearElement) {
-      yearElement.textContent = new Date().getFullYear();
-    }
-  </script>
-
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
-
 </html>
